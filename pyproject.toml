@@ -1,0 +1,18 @@
+[project]
+name = "eagv3-session6-agent"
+version = "0.1.0"
+description = "Session 6 four-role agentic workflow (Perception/Memory/Decision/Action) over MCP and the LLM Gateway V3."
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.0",
+    "pydantic>=2.6",
+    "httpx>=0.27",
+    "python-dotenv>=1.0",
+    # MCP server tool deps (lazy-imported inside mcp_server.py):
+    "ddgs>=8.0",
+    "tavily-python>=0.5",
+    "crawl4ai>=0.6",
+]
+
+[tool.uv]
+package = false

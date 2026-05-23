@@ -1,0 +1,40 @@
+# API Keys and sensitive credentials
+.env
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Databases and SQLite logs
+*.db
+*.db-journal
+*.sqlite3
+
+# Python caches and compiles
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Agent runtime state — cleanable between assignment attempts
+state/
+
+# MCP server runtime
+sandbox/
+usage.json
+
+# Internal reference docs (course material, assignment spec) — kept locally for
+# context but not part of the submitted artifact.
+_internal/
+
+# Claude Code's local project state.
+.claude/
+
